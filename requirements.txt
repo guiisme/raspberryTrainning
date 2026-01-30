@@ -1,0 +1,4 @@
+gpiozero>=1.6
+adafruit-blinka
+adafruit-circuitpython-dht
+pytest
